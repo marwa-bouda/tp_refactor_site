@@ -1,0 +1,264 @@
+/* ====== RESET BASIQUE ====== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    line-height: 1.6;
+    font-family: Arial;
+    color: #333;
+}
+
+/* ====== NAVIGATION ====== */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1e293b;
+    padding: 15px 30px;
+    
+}
+
+nav .nav-logo {
+    font-size: 22px;
+    color: white;
+    font-weight: bold;
+    letter-spacing: 1px;
+    
+}
+ 
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    margin-left: 10px;
+    font-size: 14px;
+}
+
+/* ====== SECTION HERO ====== */
+#accueil {
+    background-image:linear-gradient(135deg,#1e3a5f,#2563eb) ;
+    text-align: center;
+    padding: 40px;
+}
+
+#accueil h1 {
+    font-size: 42px;
+    color:white;
+}
+
+#accueil p {
+    font-size: 18px;
+    color: rgba(255, 255,255, 0.85);
+}
+
+#accueil a {
+    background-color: blue;
+    color: white;
+    padding: 80px 20px;
+    text-decoration: none;
+    margin: 5px;
+}
+
+/* ====== SECTION À PROPOS ====== */
+#apropos {
+    padding: 30px;
+}
+
+#apropos h2 {
+    font-size: 22px;
+}
+
+#apropos img {
+    width: 500px;
+}
+
+#apropos ul {
+    margin-left: 20px;
+}
+
+#apropos ul li {
+    margin-bottom: 5px;
+}
+
+/* ====== SECTION FORMATIONS ====== */
+#formations {
+    padding: 30px;
+    background-color: #f0f0f0;
+}
+
+#formations h2 {
+    font-size: 22px;
+}
+
+.card-formation {
+    background-color: white;
+    padding: 15px;
+    margin: 10px;
+    width: 200px;
+    display: inline-block;
+}
+
+.card-icon {
+    font-size: 30px;
+    color: blue;
+}
+
+.card-formation h3 {
+    font-size: 16px;
+}
+
+.card-formation p {
+    font-size: 12px;
+    color: gray;
+}
+
+.card-prix {
+    color: green;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* ====== SECTION TABLEAU ====== */
+#horaires {
+    padding: 30px;
+}
+
+#horaires h2 {
+    font-size: 22px;
+}
+
+table {
+    width: 100%;
+}
+
+table tr td {
+    padding: 8px;
+    border: 1px solid gray;
+    font-size: 13px;
+}
+
+/* ====== SECTION ÉQUIPE ====== */
+#equipe {
+    padding: 30px;
+    background-color: #f5f5f5;
+}
+
+#equipe h2 {
+    font-size: 22px;
+}
+
+.membre {
+    display: inline-block;
+    width: 200px;
+    margin: 10px;
+    text-align: center;
+}
+
+.membre img {
+    width: 200px;
+}
+
+.membre h4 {
+    font-size: 16px;
+    margin-top: 8px;
+}
+
+.membre p {
+    font-size: 12px;
+    color: gray;
+}
+
+.membre a {
+    color: gray;
+    margin: 0 5px;
+    font-size: 16px;
+}
+
+/* ====== SECTION GALERIE ====== */
+#galerie {
+    padding: 30px;
+}
+
+#galerie h2 {
+    font-size: 22px;
+}
+
+#galerie img {
+    width: 300px;
+    margin: 5px;
+}
+
+/* ====== SECTION FAQ ====== */
+#faq {
+    padding: 30px;
+    background-color: #f9f9f9;
+}
+
+#faq h2 {
+    font-size: 22px;
+}
+
+.faq-item {
+    margin-bottom: 15px;
+}
+
+.faq-item h4 {
+    font-size: 15px;
+    color: black;
+}
+
+.faq-item p {
+    font-size: 13px;
+    color: gray;
+}
+
+/* ====== SECTION CONTACT ====== */
+#contact {
+    padding: 30px;
+}
+
+#contact h2 {
+    font-size: 22px;
+}
+
+#contact form input,
+#contact form select,
+#contact form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid gray;
+}
+
+#contact form button {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+/* ====== FOOTER ====== */
+footer {
+    background-color: gray;
+    color: white;
+    padding: 20px;
+    font-size: 13px;
+}
+
+footer a {
+    color: lightgray;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 5px;
+}
